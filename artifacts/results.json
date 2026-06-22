@@ -1,0 +1,22 @@
+{
+  "val": {
+    "rmse": 11.170421893376714,
+    "mae": 7.851270114580387,
+    "nasa_score": 9032.902547184285
+  },
+  "test": {
+    "rmse": 14.531845159790157,
+    "mae": 11.095263638530714,
+    "nasa_score": 318.7833490856221
+  },
+  "best_params": {
+    "learning_rate": 0.01414398468580247,
+    "num_leaves": 38,
+    "min_data_in_leaf": 44,
+    "feature_fraction": 0.6517718432471549,
+    "bagging_fraction": 0.799499083908957,
+    "bagging_freq": 4,
+    "lambda_l2": 5.119730222599128
+  },
+  "best_iter": 524
+}
