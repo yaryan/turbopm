@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+shap
+optuna
+matplotlib
+seaborn
+streamlit
+jupyter
+ipykernel
+tqdm
